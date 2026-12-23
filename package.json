@@ -1,0 +1,27 @@
+{
+  "name": "sweety-glucose-tracker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "db": "node server/setup.js",
+    "seed": "node server/seed.js",
+    "start": "node server/start.js",
+    "client": "vite",
+    "build": "vite build",
+    "test": "node --test server/*.test.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "express": "^5.1.0",
+    "pg": "^8.16.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "lucide-react": "^0.562.0",
+    "dotenv": "^17.2.3",
+    "cookie-parser": "^1.4.7"
+  },
+  "devDependencies": {
+    "vite": "^7.3.0",
+    "supertest": "^7.1.4"
+  }
+}
