@@ -1,0 +1,411 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f6f7fc;
+  color: #20213d;
+  font:
+    15px system-ui,
+    sans-serif;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+button,
+.row,
+header .wrap,
+.brand,
+i,
+nav,
+.date,
+.reading,
+.stats section div,
+.avatar {
+  display: flex;
+  align-items: center;
+}
+button,
+i,
+.avatar {
+  justify-content: center;
+}
+button {
+  cursor: pointer;
+  background: none;
+  border: 0;
+  border-radius: 10px;
+  gap: 7px;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #60657c;
+}
+button:hover {
+  background: #eeedfb;
+  color: #5143c0;
+}
+button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+.wrap {
+  width: min(1120px, 93%);
+  margin: auto;
+}
+header {
+  background: white;
+  border-bottom: 1px solid #e7e8ef;
+}
+header .wrap {
+  height: 76px;
+  gap: 12px;
+}
+.brand {
+  gap: 9px;
+  letter-spacing: -1px;
+  font-size: 24px;
+  margin-right: auto;
+}
+i,
+.avatar {
+  background: #6354df;
+  color: white;
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+.brand svg {
+  width: 23px;
+  height: 23px;
+}
+.avatar {
+  border-radius: 50%;
+  color: #5747cd;
+  background: #efecff;
+  font-weight: 700;
+}
+header b {
+  max-width: 25%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: 14px;
+}
+header button {
+  margin-left: 10px;
+}
+.row {
+  justify-content: space-between;
+  gap: 12px;
+}
+.headline {
+  margin: 42px 0 28px;
+}
+h1,
+h2,
+p {
+  margin: 0;
+}
+h1 {
+  font-size: 33px;
+  letter-spacing: -1.25px;
+}
+h2 {
+  font-size: 19px;
+  letter-spacing: -0.5px;
+}
+p,
+small {
+  color: #696f86;
+}
+p {
+  margin-top: 7px;
+  line-height: 1.5;
+}
+.primary,
+.danger {
+  background: #6051d8;
+  color: white;
+  padding: 14px 20px;
+  box-shadow: 0 4px 10px #5241cc22;
+}
+.primary:hover {
+  background: #5040c4;
+  color: white;
+}
+.danger,
+.danger:hover {
+  background: #b22d47;
+  color: white;
+}
+nav {
+  padding: 4px;
+  background: #e9ebf4;
+  border-radius: 13px;
+}
+nav button {
+  padding: 10px 18px;
+}
+[aria-pressed="true"] {
+  background: white;
+  color: #5445c9;
+  box-shadow: 0 1px 5px #0e19441c;
+}
+.date,
+section,
+dialog {
+  background: white;
+  border: 1px solid #e6e8f1;
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: 0 3px 9px #26255204;
+}
+.date {
+  border-radius: 12px;
+  padding: 2px;
+}
+.date input {
+  background: none;
+  border: 0;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 6px;
+}
+.stats,
+.panels {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin: 22px 0;
+}
+.stats section div {
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #60657b;
+  margin-bottom: 14px;
+}
+.stats section:first-child {
+  background: linear-gradient(115deg, #5545cf, #7868ed);
+  color: white;
+}
+.stats section:first-child :is(div, small) {
+  color: white;
+}
+.stats section:nth-child(2) svg {
+  color: #d96640;
+}
+.stats section:nth-child(3) svg {
+  color: #138877;
+}
+.stats section:nth-child(4) svg {
+  color: #6656dc;
+}
+.stats strong {
+  font-size: 32px;
+  letter-spacing: -1px;
+  margin-right: 7px;
+}
+.panels {
+  grid-template-columns: 1.4fr 1fr;
+  margin-bottom: 48px;
+}
+.trend svg {
+  width: 100%;
+  height: auto;
+  font: 13px system-ui;
+  fill: #666c84;
+  margin-top: 18px;
+}
+.trend p {
+  font-size: 14px;
+}
+.reading {
+  gap: 8px;
+  border-top: 1px solid #eceef5;
+  min-height: 71px;
+  font-size: 14px;
+  font-weight: 500;
+}
+.reading div {
+  flex: 1;
+  margin-left: 4px;
+}
+.reading small {
+  display: block;
+  margin-top: 2px;
+}
+.reading b {
+  font-size: 18px;
+  margin-right: 8px;
+}
+.reading button {
+  padding: 7px;
+}
+.reading button svg {
+  width: 16px;
+}
+.reading button[aria-label^="Delete"]:hover {
+  color: #b22d47;
+  background: #fff0f0;
+}
+.scroll {
+  max-height: 288px;
+  overflow: auto;
+  margin-top: 19px;
+}
+.s0 {
+  background: #fff3d9;
+  color: #a7650f;
+}
+.s1 {
+  background: #ffede6;
+  color: #c55329;
+}
+.s2 {
+  background: #dbf6ed;
+  color: #157264;
+}
+.s3 {
+  background: #efebff;
+  color: #6353cc;
+}
+.link {
+  color: #5948ce;
+}
+.empty {
+  text-align: center;
+}
+.auth {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(ellipse at top, #e4e2ff, transparent 65%);
+}
+.auth section,
+dialog {
+  width: min(420px, 94%);
+  padding: 32px;
+  color: inherit;
+  box-shadow: 0 18px 62px #211b600e;
+}
+.auth .brand {
+  margin-bottom: 32px;
+}
+.auth .link {
+  margin: 18px auto 0;
+}
+form label {
+  display: block;
+  margin: 20px 0;
+  font-weight: 600;
+  font-size: 14px;
+}
+label input,
+select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cfd3e2;
+  border-radius: 9px;
+  margin-top: 7px;
+  background: white;
+  font-size: 16px;
+  font-weight: 400;
+}
+form :is(.primary, .danger) {
+  width: 100%;
+  margin-top: 16px;
+}
+dialog::backdrop {
+  background: #14103866;
+}
+[role="alert"] {
+  color: #a52e42;
+}
+@media (max-width: 900px) {
+  .panels {
+    grid-template-columns: 1fr;
+  }
+  .stats {
+    grid-template-columns: 1fr 1fr;
+  }
+  .controls {
+    flex-wrap: wrap;
+  }
+  .headline {
+    margin-top: 26px;
+  }
+}
+@media (max-width: 650px) {
+  header b,
+  .avatar {
+    display: none;
+  }
+  .headline,
+  .controls {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .controls {
+    flex-direction: column-reverse;
+  }
+  nav button {
+    padding: 10px 6px;
+    flex: auto;
+    font-size: 13px;
+  }
+  .date {
+    justify-content: space-between;
+  }
+  .stats,
+  .panels {
+    gap: 10px;
+    margin: 14px 0;
+  }
+  section {
+    padding: 16px;
+  }
+  .stats strong {
+    font-size: 25px;
+  }
+  .stats section div {
+    margin-bottom: 6px;
+  }
+  .reading {
+    gap: 3px;
+    font-size: 13px;
+  }
+  .reading i {
+    width: 30px;
+    height: 30px;
+  }
+  .reading b {
+    margin-right: 0;
+  }
+  .reading button {
+    padding: 5px;
+  }
+  h1 {
+    font-size: 28px;
+  }
+  p {
+    font-size: 14px;
+  }
+  .trend svg {
+    font-size: 16px;
+  }
+  .auth section,
+  dialog {
+    padding: 22px;
+  }
+}
