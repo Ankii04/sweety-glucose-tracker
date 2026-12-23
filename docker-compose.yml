@@ -1,0 +1,25 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: sweety
+      POSTGRES_PASSWORD: localdemo
+    volumes:
+      - data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d sweety"]
+      interval: 3s
+      timeout: 3s
+      retries: 15
+  app:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgres://postgres:localdemo@db:5432/sweety
+    ports:
+      - "127.0.0.1:3000:3000"
+    command: ["sh", "-c", "npm run db && npm run seed && npm start"]
+volumes:
+  data:
