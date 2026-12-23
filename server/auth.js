@@ -23,12 +23,10 @@ auth.post("/register", async (req, res) => {
     password.trim().length < 8 ||
     Buffer.byteLength(password) > 72
   )
-    return res
-      .status(400)
-      .json({
-        error:
-          "Use at least 8 characters and at most 72 bytes for your password.",
-      });
+    return res.status(400).json({
+      error:
+        "Use at least 8 characters and at most 72 bytes for your password.",
+    });
   const hash = await bcrypt.hash(password, 12);
   const result = await db.query(
     "INSERT INTO users(name,email,password_hash) VALUES($1,$2,$3) ON CONFLICT DO NOTHING",

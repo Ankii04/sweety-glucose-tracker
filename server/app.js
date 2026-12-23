@@ -1,3 +1,4 @@
+import { readings } from "./readings.js";
 import express from "express";
 import cookies from "cookie-parser";
 import { auth } from "./auth.js";
@@ -19,6 +20,7 @@ app.use(
   express.json({ limit: "10kb" }),
   cookies(),
   auth,
+  readings,
 );
 app.use((err, req, res, next) => {
   if (err.status === 400)
